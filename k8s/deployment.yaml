@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: trendapp-deployment
+  labels:
+    app: trendapp
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: trendapp
+  template:
+    metadata:
+      labels:
+        app: trendapp
+    spec:
+      containers:
+      - name: trendapp
+        image: sharmilan6/trendapp:latest
+        ports:
+        - containerPort: 80

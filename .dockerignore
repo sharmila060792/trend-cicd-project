@@ -1,0 +1,7 @@
+.git
+.gitignore
+.env
+terraform/
+k8s/
+Jenkinsfile
+README.md
